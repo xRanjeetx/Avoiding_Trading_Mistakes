@@ -61,7 +61,7 @@ export default function Loader() {
     const start = setTimeout(() => {
       setActive(0);
       if (!reduced) timer = setInterval(() => { if (!hold.current) setActive((a) => (a + 1) % ALERTS.length); }, 3600);
-    }, 4300);
+    }, 2600); // the capsules have all landed by 2.5s
     return () => { clearTimeout(start); clearInterval(timer); };
   }, [show]);
 
